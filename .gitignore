@@ -4,3 +4,6 @@ target
 dist-newstyle
 main
 program
+*.hi
+*.o
+solution
